@@ -18,10 +18,9 @@ I build and maintain **free, zero-telemetry, offline-first open-source software*
 
 Have an annoying everyday software gap you wish someone would solve cleanly? Found a bug? Curious how something works?
 
+- **Website:** [commonscraft.org](https://commonscraft.org)
 - **GitHub Issues & Discussions:** Open an issue or question right here under [`CommonsCraft`](https://github.com/CommonsCraft)
 - **Bluesky:** [@commonscraft.bsky.social](https://bsky.app/profile/commonscraft.bsky.social)
-- **Mastodon:** [@commonscraft@mastodon.social](https://mastodon.social/@commonscraft)
-- **Website (launching soon):** `https://commonscraft.org`
 - **Contact & Security:** `commonscraftsoftware@gmail.com`
 
 ---
